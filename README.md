@@ -10,6 +10,6 @@ openBullet 官方安装包下载仓库。此处只发布安装包、校验和与
 
 Download packages from [Releases](https://github.com/bloodkilory/openBullet-releases/releases).
 
-从上方 Releases 下载对应平台的包。支持应用内更新的版本，可连续点击标题后的版本号三次，下载并发起系统安装。
+从上方 Releases 下载对应平台的包。应用更新下载不需要登录GitHub。
 
 SHA-256 digests are listed on release assets and in SHA256SUMS.txt. No GitHub login is required.
