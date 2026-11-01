@@ -4,7 +4,7 @@ Private installation packages for openBullet. Application source remains in the 
 
 openBullet 私有安装包仓库。此处只发布安装包、校验和与安装说明，源码保存在独立私有仓库；下载需要已获访问权限的 GitHub 账号。
 
-- Latest / 当前版本：[0.2.3 macOS / Android](https://github.com/bloodkilory/openBullet-releases/releases/tag/v0.2.3)
+- Latest / 当前版本：[0.3.0 macOS / Android](https://github.com/bloodkilory/openBullet-releases/releases/tag/v0.3.0)
 - macOS: universal DMG for Intel and Apple Silicon; ad-hoc signed, not Apple-notarized.
 - Android: arm64 APK, signed with the existing release certificate; system installation confirmation is required.
 - Windows / iOS: no new package in this release. Existing Alpha verification does not establish acceptance of new binaries.
