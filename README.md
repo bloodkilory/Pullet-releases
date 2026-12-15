@@ -1,14 +1,30 @@
-# openBullet Downloads / 下载
+# Pullet Official Downloads / 官方直装包下载
 
-Private installation packages for openBullet. Application source remains in the separate private source repository. An authorized GitHub account is required to access these downloads.
+Official website direct-download installers for **Pullet** ([getpullet.com](https://getpullet.com)).
 
-openBullet 私有安装包仓库。此处只发布安装包、校验和与安装说明，源码保存在独立私有仓库；下载需要已获访问权限的 GitHub 账号。
+**Pullet** 官方直装渠道安装包仓库（[getpullet.com](https://getpullet.com)）。本仓库只发布**官网直装版本**的安装包、校验和与安装说明，应用源码保存在独立私有仓库。
 
-- Latest / 当前版本：[0.3.0 macOS / Android](https://github.com/bloodkilory/openBullet-releases/releases/tag/v0.3.0)
-- macOS: universal DMG for Intel and Apple Silicon; ad-hoc signed, not Apple-notarized.
-- Android: arm64 APK, signed with the existing release certificate; system installation confirmation is required.
-- Windows / iOS: no new package in this release. Existing Alpha verification does not establish acceptance of new binaries.
+## Scope / 发布范围
 
-SHA-256 digests are listed in SHA256SUMS.txt and on release assets. Install downloaded packages manually to upgrade. In-app automatic updates are deferred; the version label only displays the installed version.
+- **Included / 本仓库仅包含**：
+  - **macOS**: Universal DMG (Apple Silicon + Intel, macOS 12+)
+  - **Windows**: x64 installer (when published for a release)
+  - **Android (Direct APK)**: arm64 signed direct-download APK (activation-code licensing)
+- **Not hosted here / 不在本仓库提供**：
+  - **iOS / App Store** and **Google Play** store builds (distributed exclusively through their official stores)
+  - Legacy pre-licensing builds
 
-校验值见 SHA256SUMS.txt。当前使用安装包手动覆盖升级，应用内自动升级方案暂停，标题小字仅展示已安装版本。
+## Downloads & Mirrors / 下载与国内镜像
+
+- **Global / 海外主下载源（GitHub Releases）**: [Latest Release](https://github.com/bloodkilory/Pullet-releases/releases/latest)
+- **China Mirror / 中国大陆镜像直链**: `https://getpullet.com/downloads/v<version>/<filename>` (same binaries & SHA-256 checksums as GitHub Releases)
+- **Official Website / 官网**: https://getpullet.com
+- **Open-Source Relay / 开源自建中继**: https://github.com/bloodkilory/Pullet-relay
+
+## Integrity Verification / 完整性校验
+
+Every release includes `SHA256SUMS.txt`. Verify downloaded installers before installing:
+
+```bash
+shasum -a 256 -c SHA256SUMS.txt
+```
